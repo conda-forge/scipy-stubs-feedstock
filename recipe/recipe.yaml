@@ -1,13 +1,13 @@
 schema_version: 1
 
 context:
-  stubs_version: 1
+  stubs_version: 2
   scipy_version: 1.18.1
   scipy_cap: 1.19.0
   python_min: "3.12"
-  optype_min: 0.15.0
-  optype_cap: 0.20.0
-  mypy_version: 2.3.1
+  optype_min: 0.19.0
+  optype_cap: 0.22.0
+  mypy_version: 2.5.0
 
 recipe:
   name: scipy-stubs-split
@@ -15,7 +15,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/scipy-stubs/scipy_stubs-${{ scipy_version }}.${{ stubs_version }}.tar.gz
-  sha256: 87995ba945f04a3c3fb9cdb5c06d093cf3637ca1271ae6799eb8030b63fb2263
+  sha256: c3868c0166bcde24604230c95861add0625788b37b203fab2faf894b54d0208c
 
 build:
   number: 0
@@ -71,7 +71,7 @@ outputs:
         requirements:
           run:
             - python ${{ python_min }}.*
-            - array-api-compat ==1.14.0  # 1.15.0 has no `py.typed`
+            - array-api-compat
             - pytest
             - matplotlib
             - mypy ==${{ mypy_version }}
