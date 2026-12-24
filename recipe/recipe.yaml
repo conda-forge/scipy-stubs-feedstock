@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  stubs_version: 2
+  stubs_version: 3
   scipy_version: 1.18.1
   scipy_cap: 1.19.0
   python_min: "3.12"
@@ -15,7 +15,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/scipy-stubs/scipy_stubs-${{ scipy_version }}.${{ stubs_version }}.tar.gz
-  sha256: c3868c0166bcde24604230c95861add0625788b37b203fab2faf894b54d0208c
+  sha256: 48700a94b04f1f7cba9d666f1b1705826a7da29c6154dabea0411aef212e5a2d
 
 build:
   number: 0
